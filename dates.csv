@@ -1,5 +1,5 @@
 RowNumber,Primary Column,DateToUse,UpdatedAt
-1,Date.today,2027-01-01,
+1,Date.today,2027-01-02,
 2,Date.CurrentMonthStart,2027-01-01,
 3,Date.CurrentMonthEnd,2027-01-31,
 4,Date.8CalendarDayCurrentMonth,2027-01-08,
@@ -29,4 +29,4 @@ RowNumber,Primary Column,DateToUse,UpdatedAt
 28,Date.NextMonthEnd,2027-02-28,
 29,Date.MonthAfterNextStart,2027-03-01,
 30,Date.MonthAfterNextEnd,2027-03-31,
-31,Date.LastUpdated,,2027-01-01 03:50:48
+31,Date.LastUpdated,,2027-01-02 03:54:48
